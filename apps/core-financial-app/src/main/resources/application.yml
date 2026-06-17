@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: core-financial-app
+  datasource:
+    url: ${KEEL_DB_URL:jdbc:postgresql://localhost:5432/keel}
+    username: ${KEEL_DB_USER:keel_app}        # least-privilege role: no DDL
+    password: ${KEEL_DB_PASSWORD:keel}
+  flyway:
+    enabled: true
+    locations: classpath:db/migration/platform,classpath:db/migration/ledger
+server:
+  port: 8080

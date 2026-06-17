@@ -1,0 +1,30 @@
+target/
+*.class
+.idea/
+*.iml
+.DS_Store
+*.log
+.env
+
+# Secrets: never commit plaintext or private keys. Only *.enc.yaml is tracked.
+ops/secrets/secrets.*.yaml
+!ops/secrets/secrets.*.yaml.example
+*.age
+keys.txt
+otel-agent.jar
+
+# IntelliJ IDEA
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/dictionaries
+.idea/**/shelf
+.idea/**/httpRequests
+.idea/**/dataSources
+.idea/**/dataSources.ids
+.idea/**/dataSources.local.xml
+.idea/**/sqlDataSources.xml
+.idea/**/dynamic.xml
+.idea/**/uiDesigner.xml
+.idea/**/gradle.xml
+.idea/**/libraries
+.idea/queries

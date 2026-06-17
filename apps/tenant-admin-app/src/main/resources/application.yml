@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: tenant-admin-app
+  datasource:
+    url: ${KEEL_CATALOG_DB_URL:jdbc:postgresql://localhost:5432/keel}
+    username: ${KEEL_PROVISIONER_USER:keel_provisioner}   # privileged: DDL allowed
+    password: ${KEEL_PROVISIONER_PASSWORD:keel}
+  flyway:
+    enabled: false        # provisioner runs migrations into tenant schemas explicitly (ADR-0010)
+server:
+  port: 8081
